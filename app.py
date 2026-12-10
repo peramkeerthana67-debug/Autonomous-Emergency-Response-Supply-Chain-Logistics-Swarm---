@@ -579,3 +579,9 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+    def create_app():
+    app = Flask(__name__)
+    return app
+    app = create_app()
+    app = my_app
+    python -c "import app; print(app.app)"
